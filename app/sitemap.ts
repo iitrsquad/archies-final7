@@ -1,5 +1,9 @@
 ﻿import { MetadataRoute } from 'next';
 
+export const dynamic = 'force-dynamic';
+export const revalidate = 0;
+
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://archiesrestro.com';
 
