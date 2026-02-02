@@ -94,7 +94,7 @@
 3. `app/sitemap.ts` - Domain URL
 4. `.env.local` - Verify production credentials
 5. All metadata in page files - Verify URLs
-6. `middleware.ts` - Admin protection
+6. `proxy.ts` - Admin protection
 
 ---
 
